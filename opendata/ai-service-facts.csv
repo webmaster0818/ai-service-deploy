@@ -46,8 +46,8 @@ AI inside 株式会社,https://inside.ai/,"ai-agent|gyomu-jidoka|ai-kaihatsu",,,
 株式会社LionAI,https://www.lion-ai.co.jp/,"ai-kaihatsu|dx-consul|rag|chatbot|ai-kenshu|gyomu-jidoka|gazo-onsei",false,料金を知りたい ▶︎ 今すぐ資料請求 ▶︎ お問い合わせ,,,9,2026-09-23
 HEROZ株式会社,https://heroz.co.jp/,"dx-consul|naisei-shien|ai-kaihatsu|ai-agent|rag",true,月額10万円,true,,15,2026-09-23
 株式会社FRONTEO,https://www.fronteo.com/,"dx-consul|naisei-shien|rag|ai-governance",,,,,4,2026-09-23
-株式会社イノーバ,https://innova-jp.com/,"aeo|llmo|web-seisaku|naisei-shien|dx-consul|ai-kenshu",,,true,,15,2026-09-23
-TechSuite株式会社,https://techsuite.co.jp/,"dx-consul|llmo|ai-kaihatsu",,,,,15,2026-09-23
+株式会社イノーバ,https://innova-jp.com/,"aeo|llmo|web-seisaku|naisei-shien|dx-consul|ai-kenshu",true,"LP制作（LP AI瞬作）は1ページ150,000円〜（税抜。CMSへの実装は追加費用20,000円）。BtoBマーケティング支援の目安として、Webサイト改善 300万円〜／プロジェクト、コンテンツ制作 50万円〜／月などもFAQに掲載しています（税の記載なし）。LLMO/AIO対策（AI対策診断・改善 伴走支援サービス）のページには金額の掲載がありません",true,,15,2027-01-02
+TechSuite株式会社,https://techsuite.co.jp/,"dx-consul|llmo|ai-kaihatsu",true,AI検索対策（AI検索パートナーズ）：初期包括調査（単月）40万円〜、月額コンサルティング 月40万円〜。最小構成時の目安額で、対策範囲・サイト規模・目標KPIによって変わり、詳細は個別見積もりと案内しています。AI検索対策の法人研修は、研修資料作成 30万円〜・研修実施（1回）15万円〜で、初回契約時は初期費用20万円が別途（いずれも税込・税別の記載なし）。生成AI/DXコンサルティング事業のページには金額の掲載がありません,true,,15,2027-01-02
 株式会社Citadel AI,https://citadel-ai.com/ja/,"ai-governance",,,,,15,2026-10-02
 株式会社ChillStack,https://chillstack.com/,"ai-governance",,,,,15,2026-10-02
 株式会社キカガク,https://www.kikagaku.co.jp/,"naisei-shien|ai-kenshu|ai-kaihatsu|ai-agent",,,true,"導入企業数1,000社",15,2026-10-02
@@ -88,7 +88,7 @@ AIセキュリティ株式会社,https://aisecurity.co.jp/,"ai-governance",true,
 株式会社ギックス,https://www.gixo.jp/,"dx-consul|data-kiban|naisei-shien",,,,,15,2026-10-12
 株式会社イーストクリエイティブ,https://www.east.co.jp/,"aeo|llmo|web-seisaku|ai-kenshu",,LLMO対策 / AEO対策・Webデザイン・生成AI利活用研修のページに金額の記載はありません。公式サイトのFAQでは、Webサイト制作の費用は目的・ページ数・機能によって変動し、見積もりは無料と案内しています,true,,15,2027-01-01
 secondz digital株式会社,https://secondz.digital/,"aeo|dx-consul|ai-agent|llmo|ai-kaihatsu",false,secondz Agentsense には無料簡易診断があります。詳細な競合分析・ロードマップは有償診断で提案（金額の掲載なし）,true,,15,2026-12-31
-株式会社bon,https://boninc.co.jp/,"llmo|web-seisaku|aeo",,,true,,15,2026-10-13
+株式会社bon,https://boninc.co.jp/,"llmo|web-seisaku|aeo",,"LLMO/AEO対策サービスとWebサイト制作のページに金額の掲載はなく、制作の費用は相談内容と予算に応じて調整すると案内しています。このほか、Web戦略の相談サービス（セカンドオピニオン）は、お試し相談プラン 16,500円・調査・解析プラン 55,000円・改善策ご提案プラン 110,000円（いずれも税込）を掲載しています",true,,15,2027-01-02
 Ridgelinez株式会社,https://www.ridgelinez.com/,"data-kiban|ai-governance|dx-consul|ai-agent",,,true,,15,2026-10-14
 クラスメソッド株式会社,https://classmethod.jp/,"ai-kaihatsu|dx-consul|naisei-shien|data-kiban|rag|ai-kenshu",true,"AI-Starter（社内生成AI環境）月額 200,000 円〜（税別）・アプリケーション利用料＋保守運用費を含む・最低利用期間6ヶ月・初期費用は別途見積もり。データ基盤構築ほか個別サービスの料金は確認できませんでした",true,"支援実績5,600社以上（AWS・クラウド等を含む全社の数字）",15,2026-10-14
 株式会社DATAFLUCT,https://datafluct.com/,"ai-agent|data-kiban|ai-kaihatsu",,,true,,15,2026-10-14
